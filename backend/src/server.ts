@@ -51,6 +51,18 @@ const start = async (): Promise<void> => {
     });
   });
 
+  app.get('/', (_req, res) => {
+    res.json({
+      message: 'Dummy API is running',
+      docs: {
+        health: '/api/health',
+        login: '/api/auth/login',
+        profile: '/api/users/me?userId=Issac',
+        records: '/api/records?userId=Issac&role=GENERAL_USER'
+      }
+    });
+  });
+
   app.post('/api/auth/login', async (req, res) => {
     await applyDelay(req);
     const { userId, password, role } = req.body as { userId: string; password: string; role: Role };

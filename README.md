@@ -27,8 +27,8 @@
 - Modularized services (`AuthService`, `UserService`, `AdminService`) and guards/interceptor
 
 ## Demo Credentials
-- General: `aarav / Pass@123` (Role: General User)
-- General: `ira / Pass@123` (Role: General User)
+- General: `Issac / Pass@123` (Role: General User)
+- General: `sam / Pass@123` (Role: General User)
 - Admin: `admin / Admin@123` (Role: Admin)
 
 ## Backend Configuration

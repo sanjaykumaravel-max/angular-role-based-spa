@@ -2,20 +2,20 @@
   "users": [
     {
       "id": "u1001",
-      "name": "Aarav Sharma",
-      "userId": "aarav",
+      "name": "Issac Vimal",
+      "userId": "Issac",
       "password": "Pass@123",
       "role": "GENERAL_USER",
-      "email": "aarav@example.com",
+      "email": "issac@example.com",
       "department": "Sales"
     },
     {
       "id": "u1002",
-      "name": "Ira Mehta",
-      "userId": "ira",
+      "name": "Sanjay samuel",
+      "userId": "sam",
       "password": "Pass@123",
       "role": "GENERAL_USER",
-      "email": "ira@example.com",
+      "email": "sam@example.com",
       "department": "Operations"
     },
     {
@@ -31,7 +31,7 @@
   "records": [
     {
       "id": "r-1",
-      "ownerUserId": "aarav",
+      "ownerUserId": "Issac",
       "title": "Q1 Pipeline",
       "classification": "USER",
       "status": "ACTIVE",
@@ -39,7 +39,7 @@
     },
     {
       "id": "r-2",
-      "ownerUserId": "aarav",
+      "ownerUserId": "Issac",
       "title": "Territory Notes",
       "classification": "USER",
       "status": "REVIEW",
@@ -47,7 +47,7 @@
     },
     {
       "id": "r-3",
-      "ownerUserId": "ira",
+      "ownerUserId": "sam",
       "title": "Vendor Checklist",
       "classification": "USER",
       "status": "ACTIVE",
