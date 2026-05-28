@@ -1,0 +1,11 @@
+:root {
+  --bg-soft: #f8fafc;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #e0f2fe, #f8fafc 45%);
+  min-height: 100vh;
+}

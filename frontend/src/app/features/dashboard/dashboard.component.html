@@ -1,0 +1,31 @@
+<section class="page" *ngIf="user as u">
+  <header class="top">
+    <div>
+      <h2>Welcome, {{ u.name }}</h2>
+      <p>{{ u.role === 'ADMIN' ? 'Administrator access' : 'General user access' }} | {{ u.department }}</p>
+    </div>
+    <div class="actions">
+      <a *ngIf="u.role === 'ADMIN'" routerLink="/admin">Manage Users</a>
+      <button (click)="logout()">Logout</button>
+    </div>
+  </header>
+
+  <div class="loader" *ngIf="loading">Loading user profile and records asynchronously...</div>
+
+  <table *ngIf="!loading">
+    <thead>
+      <tr>
+        <th>ID</th><th>Title</th><th>Classification</th><th>Status</th><th>Updated</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let r of records">
+        <td>{{ r.id }}</td>
+        <td>{{ r.title }}</td>
+        <td>{{ r.classification }}</td>
+        <td>{{ r.status }}</td>
+        <td>{{ r.updatedAt }}</td>
+      </tr>
+    </tbody>
+  </table>
+</section>

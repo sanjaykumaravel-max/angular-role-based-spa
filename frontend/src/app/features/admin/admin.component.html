@@ -1,0 +1,31 @@
+<section class="admin-page">
+  <h2>Admin User Management</h2>
+  <p>Create, list and remove general users in the local DB.</p>
+
+  <form [formGroup]="form" (ngSubmit)="createUser()" class="grid">
+    <input placeholder="User ID" formControlName="userId" />
+    <input placeholder="Name" formControlName="name" />
+    <input placeholder="Password" formControlName="password" />
+    <input placeholder="Email" formControlName="email" />
+    <input placeholder="Department" formControlName="department" />
+    <select formControlName="role"><option value="GENERAL_USER">General User</option><option value="ADMIN">Admin</option></select>
+    <input type="number" placeholder="Delay" formControlName="delay" />
+    <button type="submit">Create User</button>
+  </form>
+
+  <p *ngIf="message">{{ message }}</p>
+  <p *ngIf="loading">Loading users...</p>
+
+  <table *ngIf="!loading">
+    <thead><tr><th>User ID</th><th>Name</th><th>Role</th><th>Email</th><th>Action</th></tr></thead>
+    <tbody>
+      <tr *ngFor="let u of users">
+        <td>{{ u.userId }}</td>
+        <td>{{ u.name }}</td>
+        <td>{{ u.role }}</td>
+        <td>{{ u.email }}</td>
+        <td><button (click)="removeUser(u.userId)" [disabled]="u.role === 'ADMIN'">Delete</button></td>
+      </tr>
+    </tbody>
+  </table>
+</section>

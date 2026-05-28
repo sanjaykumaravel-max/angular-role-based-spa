@@ -1,0 +1,27 @@
+<section class="login-shell">
+  <div class="brand-panel">
+    <p class="eyebrow">Secure Portal</p>
+    <h1>Role-aware Angular SPA</h1>
+    <p>Demo users: `aarav`/`Pass@123`, `ira`/`Pass@123`, `admin`/`Admin@123`.</p>
+  </div>
+
+  <form class="login-card" [formGroup]="form" (ngSubmit)="submit()">
+    <h2>Sign in</h2>
+
+    <label>User ID <input formControlName="userId" /></label>
+    <label>Password <input type="password" formControlName="password" /></label>
+
+    <label>
+      Role
+      <select formControlName="role">
+        <option value="GENERAL_USER">General User</option>
+        <option value="ADMIN">Admin</option>
+      </select>
+    </label>
+
+    <label>API Delay (ms) <input type="number" formControlName="delay" /></label>
+
+    <button [disabled]="loading" type="submit">{{ loading ? 'Authenticating...' : 'Login' }}</button>
+    <p class="error" *ngIf="error">{{ error }}</p>
+  </form>
+</section>

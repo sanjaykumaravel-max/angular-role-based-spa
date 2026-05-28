@@ -1,0 +1,73 @@
+{
+  "users": [
+    {
+      "id": "u1001",
+      "name": "Aarav Sharma",
+      "userId": "aarav",
+      "password": "Pass@123",
+      "role": "GENERAL_USER",
+      "email": "aarav@example.com",
+      "department": "Sales"
+    },
+    {
+      "id": "u1002",
+      "name": "Ira Mehta",
+      "userId": "ira",
+      "password": "Pass@123",
+      "role": "GENERAL_USER",
+      "email": "ira@example.com",
+      "department": "Operations"
+    },
+    {
+      "id": "a9001",
+      "name": "Admin User",
+      "userId": "admin",
+      "password": "Admin@123",
+      "role": "ADMIN",
+      "email": "admin@example.com",
+      "department": "IT"
+    }
+  ],
+  "records": [
+    {
+      "id": "r-1",
+      "ownerUserId": "aarav",
+      "title": "Q1 Pipeline",
+      "classification": "USER",
+      "status": "ACTIVE",
+      "updatedAt": "2026-05-20"
+    },
+    {
+      "id": "r-2",
+      "ownerUserId": "aarav",
+      "title": "Territory Notes",
+      "classification": "USER",
+      "status": "REVIEW",
+      "updatedAt": "2026-05-23"
+    },
+    {
+      "id": "r-3",
+      "ownerUserId": "ira",
+      "title": "Vendor Checklist",
+      "classification": "USER",
+      "status": "ACTIVE",
+      "updatedAt": "2026-05-25"
+    },
+    {
+      "id": "r-4",
+      "ownerUserId": "admin",
+      "title": "Audit Matrix",
+      "classification": "ADMIN",
+      "status": "ACTIVE",
+      "updatedAt": "2026-05-27"
+    },
+    {
+      "id": "r-5",
+      "ownerUserId": "admin",
+      "title": "Security Exceptions",
+      "classification": "ADMIN",
+      "status": "RESTRICTED",
+      "updatedAt": "2026-05-28"
+    }
+  ]
+}
